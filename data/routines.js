@@ -97,8 +97,8 @@ PLANS.gym={
  ]),
  B:session('Rutina B','Potencia + unilateral','55-60 min','Alta','Lo más específico para softbol: salto, giro de cadera y una pierna por vez. Lo explosivo va primero, estando fresco. Mejor no elegirla el día antes de un partido.',[
   ex('Entrada en calor en bici',1,'6-8 min',0,'stationary bike walk','Resistencia baja. Sumá balanceos de pierna y rotaciones de torso.'),
-  ex('Saltos al cajón',3,'5',90,'','Cajón a la altura de la rodilla. Saltá fuerte, caé suave con las dos piernas y bajá caminando, sin saltar. Nilmar hace sentadilla al cajón rápida.',true),
-  ex('Lanzamiento rotacional con balón medicinal',3,'6 por lado',60,'','De costado a la pared, balón de 3-5 kg: girá desde la cadera de atrás y lanzalo fuerte contra la pared. Es el patrón del swing.',true),
+  ex('Peso muerto con barra hexagonal explosivo',3,'5',90,'trap bar deadlift','Peso moderado (que podrías levantar 8-10 veces): subí lo más rápido que puedas y bajá controlado. Potencia de cadera para arrancar y batear. Si no hay barra hexagonal, hacé prensa de piernas empujando rápido. Nilmar hace sentadilla al cajón rápida.'),
+  ex('Landmine 180',3,'6 por lado',60,'landmine 180','Barra con una punta fija en un rincón o soporte, peso liviano en la otra. Brazos estirados: llevala de una cadera a la otra girando desde las caderas y pivoteando los pies, rápido y controlado. Es el patrón del swing. Si no hay landmine, hacé leñador en polea.'),
   ex('Sentadilla búlgara con mancuernas',3,'8-10 por pierna',90,'bulgarian split squat','Pie de atrás en el banco. Torso apenas inclinado. Nilmar hace subida al cajón.'),
   ex('Hip thrust con barra',3,'10-12',90,'barbell glute bridge','Espalda en el banco, barra sobre la cadera con almohadilla. Apretá glúteos 1 segundo arriba: el motor del bateo y la carrera.'),
   ex('Press de hombros con mancuernas sentado',3,'8-10',90,'dumbbell seated shoulder press','Con respaldo y sin arquear la espalda. Bajá hasta la altura de las orejas.'),
